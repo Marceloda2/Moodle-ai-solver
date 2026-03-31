@@ -1,0 +1,7 @@
+67: indicator_shape=ft.RoundedRectangleBorder(radius=8),
+118: border=ft.Border(bottom=ft.BorderSide(1, BORDER_COLOR)),
+133: padding=40, bgcolor=CARD_BG, margin=30, border_radius=15, border=ft.Border.all(1, BORDER_COLOR)
+196: border=ft.Border.all(1, status_color),
+220: padding=20, bgcolor=CARD_BG, border_radius=15, border=ft.Border.all(1, BORDER_COLOR),
+322: shape=ft.RoundedRectangleBorder(radius=10)
+423: padding=15, bgcolor=CARD_BG, border_radius=10, border=ft.Border.all(1, BORDER_COLOR)
